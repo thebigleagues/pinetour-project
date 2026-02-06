@@ -1,0 +1,684 @@
+    .body {
+        margin: 0;
+        padding: 0;
+        font-family: 'inter';
+    }
+
+    .flex-center {
+        justify-content: center;
+        align-content: center;
+        display: flex;
+    }
+
+    .navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100px;
+        padding: 0px 100px;
+
+    }
+
+    .sec1background {
+        background-image: url("./sec1-bg.png");
+        background-size: cover;
+    }
+
+    .navigationtext {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+        justify-content: center;
+        height: 100px;
+        font-family: 'Inter';
+        color: #ffffff;
+        align-items: center;
+        width: 392px;
+    }
+
+    .EN {
+        border: 1px solid white;
+        border-radius: 100%;
+        height: 40px;
+        width: 40px;
+        font-family: 'inter';
+        font-size: 14px;
+        background-color: white;
+        text-align: center;
+    }
+
+    .puremagic {
+        font-family: 'Bebas neue';
+        font-size: 80px;
+        color: rgba(255, 255, 255, 0.72);
+        text-align: center;
+        height: 80px;
+        width: 618px;
+        margin: 0 auto;
+        padding-top: 150px;
+    }
+
+    .awaits {
+        font-family: 'Bebas neue';
+        font-size: 250px;
+        text-align: center;
+        height: 250px;
+        width: 618px;
+        padding-top: 10px;
+        margin: 0 auto;
+        color: #ffffff;
+    }
+
+    .p024 {
+        font-family: 'Bebas neue';
+        font-size: 64px;
+        text-align: center;
+        color: white;
+        margin: 0 auto;
+        padding-top: 50px;
+        height: 400px;
+    }
+
+    .filler {
+        color: transparent;
+        padding-top: 200px;
+    }
+
+    .fourborders {
+        display: flex;
+        height: 600px;
+        background-image: url("./sec2-bg.png");
+        margin: 0 auto;
+        justify-content: space-evenly;
+        padding-top: 100px;
+        ;
+    }
+
+    .terkhiin {
+
+        height: 500px;
+        width: 350px;
+        background: linear-gradient(0deg, rgba(34, 34, 34, 0.03) 0%, rgba(34, 34, 34, 0.03) 100%), linear-gradient(0deg, rgba(157, 184, 218, 0.20) 0%, rgba(157, 184, 218, 0.20) 100%), url(./terkhiin.png) lightgray -207.022px 0px / 321.45% 128.429% no-repeat;
+        border-radius: 40px;
+        box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+        color: rgba(253, 253, 254, 0.80);
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    .monastery {
+
+        height: 500px;
+        width: 350px;
+        background: linear-gradient(0deg, rgba(34, 34, 34, 0.03) 0%, rgba(34, 34, 34, 0.03) 100%), linear-gradient(0deg, rgba(157, 184, 218, 0.20) 0%, rgba(157, 184, 218, 0.20) 100%), url(./monastery.png) lightgray -207.022px 0px / 321.45% 128.429% no-repeat;
+        border-radius: 40px;
+        box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+        color: rgba(253, 253, 254, 0.80);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .khuvsgul {
+        height: 500px;
+        width: 350px;
+        background: linear-gradient(0deg, rgba(34, 34, 34, 0.03) 0%, rgba(34, 34, 34, 0.03) 100%), linear-gradient(0deg, rgba(157, 184, 218, 0.20) 0%, rgba(157, 184, 218, 0.20) 100%), url(./khuvsgul.png) lightgray -207.022px 0px / 321.45% 128.429% no-repeat;
+        border-radius: 40px;
+        box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+        color: rgba(253, 253, 254, 0.80);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .khorgiin {
+        height: 500px;
+        width: 350px;
+        background: linear-gradient(0deg, rgba(34, 34, 34, 0.03) 0%, rgba(34, 34, 34, 0.03) 100%), linear-gradient(0deg, rgba(157, 184, 218, 0.20) 0%, rgba(157, 184, 218, 0.20) 100%), url(./khorgiin.png) lightgray -207.022px 0px / 321.45% 128.429% no-repeat;
+        border-radius: 40px;
+        box-shadow: -8px -8px 0 0 rgba(31, 114, 170, 0.46), 8px 8px 0 0 rgba(41, 114, 139, 0.25);
+        color: rgba(253, 253, 254, 0.80);
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    .k1 {
+        font-size: 37px;
+        text-align: center;
+        font-family: 'bebas neue';
+        text-transform: uppercase;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 500px;
+        border-radius: 40px;
+    }
+
+    .sec3 {
+        background-image: url('./sec3-bg.png');
+        background-size: cover;
+        border: 1px solid transparent;
+        width: 100%;
+        height: 1200px;
+        mask-repeat: no-repeat;
+
+    }
+
+    .sec3text1 {
+        font-size: 42px;
+        font-style: semi-bold;
+        text-align: center;
+        color: rgba(24, 24, 27, 0.7);
+        ;
+    }
+
+    .sec3text2 {
+        font-style: medium;
+        font-size: 21px;
+    }
+
+    .d1 {
+        width: 513;
+        height: 110px;
+        border-radius: 120px;
+        opacity: 1;
+        border: 1px solid beige;
+        width: 500px;
+        margin-left: 2;
+        line-height: normal;
+        padding: 30px;
+        display: block;
+        align-self: stretch;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .k1 {
+        opacity: 1;
+        text-align: center;
+        justify-content: center;
+        display: flex;
+    }
+
+    .khorgiin:hover,
+    .monastery:hover,
+    .khuvsgul:hover,
+    .terkhiin:hover {
+        opacity: 0.5;
+        background-color: rgb(26, 19, 19);
+        transition: 0.5s;
+        color: white;
+    }
+
+    .container1 {
+        display: flex;
+        width: 700px;
+        height: 150px;
+        justify-content: space-between;
+        border-radius: 120px;
+        background-color: beige;
+        margin-left: 200px;
+        margin-top: 40px;
+
+    }
+
+    .container2 {
+        display: flex;
+        width: 700px;
+        height: 150px;
+        justify-content: space-between;
+        border-radius: 120px;
+        background-color: rgba(139, 184, 193, 0.80);
+        margin-left: 200px;
+        margin-top: 40px;
+
+    }
+
+    .container3 {
+        display: flex;
+        width: 700px;
+        height: 150px;
+        justify-content: space-between;
+        border-radius: 120px;
+        background-color: rgba(170, 216, 215, 0.80);
+        margin-left: 200px;
+        margin-top: 40px;
+    }
+
+    .container4 {
+        display: flex;
+        width: 700px;
+        height: 150px;
+        justify-content: space-between;
+        border-radius: 120px;
+        background-color: rgba(139, 192, 189, 0.80);
+        margin-left: 200px;
+        margin-top: 40px;
+    }
+
+    .container5 {
+        display: flex;
+        width: 700px;
+        height: 150px;
+        justify-content: space-between;
+        border-radius: 120px;
+        background-color: rgba(151, 204, 224, 0.80);
+        margin-left: 200px;
+        margin-top: 40px;
+    }
+
+    .placename {
+        font-size: 24px;
+        margin-left: 10px;
+        width: 320px;
+        height: 29px;
+        align-items: center;
+        padding-top: 50px;
+        padding-left: 30px;
+        justify-content: center;
+    }
+
+    .circlebox {
+        border-radius: 100%;
+        background-color: white;
+        color: black;
+        width: 80px;
+        height: 80px;
+        display: flex;
+        margin-top: 37px;
+        margin-right: 15px;
+        justify-content: center;
+
+    }
+
+    .capital {
+        font-size: 18px;
+        margin-left: 10px;
+        width: 68px;
+        height: 15px;
+
+    }
+
+    .pinimage {
+        width: 14px;
+        height: 14px;
+        background-image: url(./icon-pin.png);
+
+    }
+
+    .capwithpin {
+        display: flex;
+        margin: 0 auto;
+        padding-left: 40px;
+    }
+
+    .c {
+        font-size: 14px;
+        text-align: center;
+        align-items: center;
+        height: 14px;
+        margin-top: 30px;
+    }
+
+    .pinbox {
+        display: flex;
+        position: relative;
+        width: 1000px;
+        height: 1000px;
+        pointer-events: none;
+
+    }
+
+    .pin1 {
+        width: 50px;
+        height: 50px;
+        display: flex;
+        position: absolute;
+        top: 200px;
+        left: 250px;
+
+    }
+
+    .pin2 {
+        position: absolute;
+        top: 400px;
+        left: 370px;
+        width: 50px;
+        height: 50px;
+        display: flex;
+    }
+
+    .pin3 {
+        width: 50px;
+        position: absolute;
+        height: 50px;
+        display: flex;
+        top: 550px;
+        left: 50px
+    }
+
+    .pin4 {
+        width: 50px;
+        position: absolute;
+        height: 50px;
+        display: flex;
+        left: 600px;
+        top: 700px
+    }
+
+    .pin5 {
+        width: 50px;
+        position: absolute;
+        height: 50px;
+        display: flex;
+        top: 650px;
+        left: 400px
+    }
+
+    .m1 {
+        display: flex;
+    }
+
+    .containerandpinsbox {
+        width: 1000px;
+        height: 1000px;
+
+    }
+
+    .m0 {
+        display: flex;
+        width: 100%;
+        height: 1000px;
+    }
+
+    .sec3day1 {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        top: 200px;
+        right: 250px;
+        opacity: 0;
+    }
+
+    .sec3day2 {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        top: 400px;
+        right: 300px;
+        opacity: 0;
+    }
+
+    .sec3day3 {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        top: 600px;
+        right: 400px;
+        opacity: 0;
+    }
+
+    .sec3day4 {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        top: 200px;
+        right: 250px;
+        opacity: 0;
+    }
+
+    .sec3day5 {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        top: 300px;
+        right: 50px;
+        opacity: 0;
+    }
+
+    .container1:hover,
+    .container2:hover,
+    .container3:hover,
+    .container4:hover,
+    .container5:hover {
+        border: 2px solid white;
+
+    }
+
+    .m0:has(.container1:hover) .sec3day1 {
+        opacity: 1;
+    }
+
+    .m0:has(.container2:hover) .sec3day2 {
+        opacity: 1;
+    }
+
+    .m0:has(.container3:hover) .sec3day3 {
+        opacity: 1;
+    }
+
+    .m0:has(.container4:hover) .sec3day4 {
+        opacity: 1;
+    }
+
+    .m0:has(.container5:hover) .sec3day5 {
+        opacity: 1;
+    }
+
+    .sec4 {
+        background-image: url(./sec4-bg.png);
+        width: 100%;
+        height: 1120px;
+        background-size: cover;
+        mask-repeat: no-repeat;
+        border: 1px solid transparent;
+    }
+
+    .sec4h1 {
+        text-align: center;
+        font-size: 42px;
+    }
+
+    .sec4p1 {
+        color: rgba(24, 24, 27, 0.70);
+        text-align: center;
+        font-family: Inter;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        text-transform: capitalize;
+    }
+
+    .cardcontainer {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--24-px-unit-6, 24px);
+    }
+
+
+
+
+    .cards {
+        display: flex;
+        gap: 32px;
+        justify-content: center;
+        padding: 80px;
+    }
+
+
+    .card {
+        background: white;
+        width: 340px;
+        padding: 32px;
+        border-radius: 32px;
+        position: relative;
+        border: 2px solid transparent;
+        transition: border 0.3s ease, transform 0.3s ease;
+    }
+
+    .card:hover {
+        border: 2px solid #4da3ff;
+        transform: translateY(-6px);
+    }
+
+    .heart-btn {
+        position: absolute;
+        top: 24px;
+        left: 24px;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+        background: white;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .heart-btn:hover {
+        background: #f0f0f0;
+    }
+
+    .badge {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        background: #6b6fd6;
+        color: white;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 14px;
+    }
+
+    h3 {
+        margin-top: 48px;
+    }
+
+    .price {
+        font-size: 48px;
+        font-weight: 700;
+        margin: 20px 0 6px;
+    }
+
+    .tagline {
+        opacity: 0.6;
+        margin-bottom: 24px;
+    }
+
+    .features {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 32px;
+    }
+
+    .features li {
+        margin-bottom: 14px;
+        padding-left: 22px;
+        position: relative;
+    }
+
+    .features li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+    }
+
+    .select-btn {
+        width: 100%;
+        padding: 14px;
+        border-radius: 999px;
+        border: none;
+        background: #b9d8e8;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s ease, color 0.3s ease;
+    }
+
+    .card:hover .select-btn {
+        background: black;
+        color: white;
+    }
+
+    .footer {
+        background-color: rgba(159, 198, 222, 1);
+        ;
+        display: flex;
+        width: 100%px;
+        padding: 80px 120px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .footericons {
+        height: 44px;
+        width: 100%;
+
+        display: flex;
+        justify-content: space-between;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .socialmedia {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+
+
+
+
+    .fbtext {
+        color: #6972B5;
+        text-align: center;
+        font-family: Montserrat;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+    }
+
+    .fb1 {
+        display: flex;
+        min-height: 44px;
+        padding: 10px 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: var(--radius-rounded-full, 9999px);
+        background: #FAFBFC;
+        width: 150px;
+    }
+
+    .instatext {
+        color: #6972B5;
+        text-align: center;
+        font-family: Montserrat;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+    }
+
+    .instaicon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .insta {
+        display: flex;
+        min-height: 44px;
+        padding: 10px 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: var(--radius-rounded-full, 9999px);
+        background: #FAFBFC;
+        width: 150px;
+    }
+    .tourlogo {width: 101px;
+height: 35px;
+flex-shrink: 0;}
+/*FINALLY DONE*/
